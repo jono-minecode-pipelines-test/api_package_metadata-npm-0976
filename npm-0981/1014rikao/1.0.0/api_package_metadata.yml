@@ -1,0 +1,45 @@
+{
+    "name": "1014rikao",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1014rikao@1.0.0",
+    "_nodeVersion": "16.16.0",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-dJ5wzjJHtNIknsI5TwE2H8rpCgNp9Y4vDk7/+5cxyo8to3QCWHgphIEhEtQB6Cep/5FQjSlEdSWtdgT21dzoWQ==",
+        "shasum": "ee8aa1b30cf8707631af02399fba79d6142b6a80",
+        "tarball": "https://registry.npmjs.org/1014rikao/-/1014rikao-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 795,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQC+P72eknumkOkpzYDLn1Tft7RqQyxzJHpLP1DH3UIX+AIgRrcPjvVY7/+d6jF2jTsNE+sLCbdCmFgH7AEQjnYA4BU="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjST7eACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmp81Q/8C6Utue/O8H3trJeVVR3t7fVbZdXSub35oznEjeXcJ7s4olAy\r\n+IAMwNKfS6mrIO9t270DoUGU2/zd1FXXTmtZr1Yp/MDWys2G07h4CY3HkyAB\r\nqFwaAwXRfd9dA9j9i6sQM2besgBprPyNmDVRI8fnrQQ/du+tV9qUZbF/LxcB\r\nhq/WQiTvxOU96Pg4wGSnzTkgO7z0Hev2kQSmcNfXfFU06KQvjMKjASdn5u+2\r\nxLyEuHyCKgLU377TE7tfONSEFGegPqDI+T84JQYNvXq7g9WNYl7QlwZy9oCe\r\n45m24XbNKVOz7DVg38l/l6Z1WQmF/7DDhueOKfcZMfwygmLE2rQsKpAbImEj\r\nY1mtkAyBSwI4R/GILYzdHiok7xWJqcMyRTZ0qldgTVN/K9GAILU3vThC89HS\r\nFQuna6c83arb5BaANd5yqWXCnUTp7lJIAS1ajeYFSP86Ihiv1NrDskgqn3Vs\r\nZIHAfAMUVRraly/FIDa3VSEq9xpywc3r8pheKMSjviKqp15VvSzvO7GedZOK\r\ngSFe3Sn8kT62S2a/8r+JdOzqXU1nMM0pz49ZcCfaoZaJ7yyY3hmZtzcgRPY8\r\nTheZKwPkKLP4tg5M+TI4cz+6OQ2Ke/HV2ojbK2FuhJukKti6Qjz9zcnZAhrz\r\n7gdrKwQEtoHIoJvnJajr23uwyh7EKqfJwiU=\r\n=b4P/\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "limiaohua",
+        "email": "1245606822@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "limiaohua",
+            "email": "1245606822@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1014rikao_1.0.0_1665744605940_0.8408541742786306"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,35 @@
+{
+    "name": "10046.mi.com",
+    "version": "0.0.1-security",
+    "description": "security holding package",
+    "repository": "npm/security-holder",
+    "_id": "10046.mi.com@0.0.1-security",
+    "_integrity": "sha512-jGJY/hF/mbhYh2klmwX3me8h7A19WfHtOyW0v5aIxUgoQhSho4O39K7FoKFaM64G7saPvH/hXitv4V4ClV5GqQ==",
+    "_resolved": "/tmp/tmp-9-DLxb9g93FEt8",
+    "_from": "file:/tmp/tmp-9-DLxb9g93FEt8",
+    "dist": {
+        "tarball": "https://registry.npmjs.org/10046.mi.com/-/10046.mi.com-0.0.1-security.tgz",
+        "integrity": "sha512-jGJY/hF/mbhYh2klmwX3me8h7A19WfHtOyW0v5aIxUgoQhSho4O39K7FoKFaM64G7saPvH/hXitv4V4ClV5GqQ==",
+        "shasum": "6fa632870d201bae66576492d0f4023427a64a55",
+        "fileCount": 2,
+        "unpackedSize": 430,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEvyHHMgqjPQAKy0UuJ+wfSrdgTlG8HbEMKKi3gAOkNmAiBrEwA0zsGLEuJtyYwTKecGlIHC50C/ysSBpexPrUP45Q=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi2TDOACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpwPQ/8CQ/GqUGicPCGtICsWz626tS/tEZY6iL2WcCP6dp7t/K9jqF1\r\nuEs6yJ6EoElsf0MjGbFOxeBTGEkjfqLCZir303TUmV4g38NnVvH3bhV7ABj2\r\ntr2QhhEk7SuS0s4j5djZvg9Q1RGLelQTaVvki28dm9owk9X+ITuj7K9aRNxX\r\nqOhqQS8s++9WCuBmwOc7uUWS3pV3gDCxw7rwN47P0Z4Iw6wgW9f3gZ9jxJm2\r\nnNXJkqV1/Pr2QBnEZgvG+q0vRXTAHEtcMjnOGyFEVNUAQDXS45aO8CTcTSpd\r\nA9/ttdFTH135STn9woWYx+G0cDtIpLvCQPmIer3TPW2Jihjq4Lto2i+FDdUm\r\nMQhuSoD3rhbF7FIwkLhCebkY45xg7cRpFA/QnBT4Y/xxCkZ1kaKyke3oB9Pw\r\nNjnsPtHIq1xfctIgYvK9Qg82LN3LVgVmdgqnWL++bvAUgYqjQjL8IG6aixrg\r\nvwxBxAZV02ONs93PHNvdcUSdeppPJRmPJUItr7yyPv7ZZOudWjOdv1hY4qcM\r\nsZ8LdMbGcS2hVzKGAFmwYi2KvYqzVFL5MHxz7i+VbO6r0EW2Cw+JwRq2xV5X\r\nyR8BBYeRhLdGdQp1/zLWyP5qcna/aJdmI3N1U/SZYVqOxtXFEv/bCDhxR8Y1\r\nDI1CTCkKOchLeHvV+nMJNBwth18g8el0xYo=\r\n=B+uM\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "npm",
+        "email": "npm@npmjs.com"
+    },
+    "directories": {},
+    "maintainers": [],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10046.mi.com_0.0.1-security_1658400974397_0.8389993986105251"
+    },
+    "_hasShrinkwrap": false
+}

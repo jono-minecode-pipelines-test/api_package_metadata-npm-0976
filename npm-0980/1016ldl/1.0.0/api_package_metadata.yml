@@ -1,0 +1,45 @@
+{
+    "name": "1016ldl",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "ldl": "node testCal.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1016ldl@1.0.0",
+    "_nodeVersion": "16.17.0",
+    "_npmVersion": "8.15.0",
+    "dist": {
+        "integrity": "sha512-ggIvkuKxGbwSjGInZRvIai3lCGL0jHyvFBc/4NJCxBB5FFX/e7mFkto6aakriBxNz2Hz4BvyZYU7JTIAroPVHQ==",
+        "shasum": "a2fc6f47c99680f038aaf2639f80f7b45ed9012d",
+        "tarball": "https://registry.npmjs.org/1016ldl/-/1016ldl-1.0.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 1007,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDncieqMhbipm10Vl1euqIjhlo3hUPOJcuOavDiA395fQIhAOSOSTyU8eDHMNdPAEB/24NQb6IJmog99+1qwYSmaJXl"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjQ3o3ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmq/gxAAkKYqguRVbS3PNJFRaMg/ZUt8mvZqV9ANnlNTufQUxLlkK86q\r\nfG8+BulMAFv+m8yhS1UJ5SfJbkb5Rks7kzwz2yZWqmKaJdYWHiHV2JMW8L28\r\njzw03qfQ9B+eeTkCjiEqIX9pjD8roe3BoPuc+xAelcjevutpo/T/YHbuJIDS\r\n5ZXrm6NgulxwwYukCTHp0UkxCGQOoI0Pw5c3mqmenrOYiuABcvjRPxfipTGc\r\nrjfVKRsFARpAyX6oY1ML6Nod8qANDrNKYxEC8G1k646/P0VOr6EgmlilgzSB\r\nLNkVZoaEAg7Bo51FXRxrvIPWtefrHWZ0impWxy7grHllpOWJnJcTy8vTyfsL\r\nzWcB97J2CUtCNqSKII3Jvo9EFGB3PFfQhBDkti3lSQHRAvJ3gl81XtXGoFa/\r\nDX4D2xEYWu/EAzUVH4MAGYIiYfi7C2zpvg6wfUDZTFmEg8nLfHR1vt0LMz+M\r\nIesk0bOjPjbSMfpdlIZ2Ggck5fdDmw9t2cGc9z4hPMzyjAZdMk/QiamweW4K\r\nfUHzpBpyhxqD1LaQ5oNzUCTGB5/R00xh0rt6mMEpieUJein4tK+b49DdlHrb\r\nCnXIrBeJraT2WQ0rqUab2raoAuqKeEuacNwlVsFCCjLbcfB+9nSKQ5BFgjc+\r\nzN8RyEpNNgotS5CzsfPFtKvEaJZpmtNNsGk=\r\n=AO7D\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "ldl123456",
+        "email": "1569902602@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ldl123456",
+            "email": "1569902602@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1016ldl_1.0.0_1665366583151_0.33336406996968604"
+    },
+    "_hasShrinkwrap": false
+}

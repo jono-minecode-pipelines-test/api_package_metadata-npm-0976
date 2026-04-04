@@ -1,0 +1,61 @@
+{
+    "name": "11.calculator",
+    "version": "1.0.1",
+    "description": "\u81ea\u5b9a\u4e49\u7b80\u5355\u8ba1\u7b97\u5668\u6a21\u677f",
+    "main": "lib/calculator.js)",
+    "directories": {
+        "lib": "lib"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/zhan1218/calculator.git"
+    },
+    "keywords": [
+        "node.js",
+        "\u81ea\u5b9a\u4e49\u6a21\u677f",
+        "\u8ba1\u7b97\u5668"
+    ],
+    "author": {
+        "name": "sunny"
+    },
+    "license": "ISC",
+    "homepage": "https://github.com/zhan1218/calculator#readme",
+    "bugs": {
+        "url": "https://github.com/zhan1218/calculator/issues"
+    },
+    "_id": "11.calculator@1.0.1",
+    "_npmVersion": "5.6.0",
+    "_nodeVersion": "10.1.0",
+    "_npmUser": {
+        "name": "sunny1218",
+        "email": "anne985@163.com"
+    },
+    "dist": {
+        "integrity": "sha512-+AbeUKVI5wfgykK3pq7mJqWBjHf2K/Y4LImCQP0IRIybgSRQo1MdWGKSZ64WiFY37mOX9ZJ4lQY9q0g30nyvXQ==",
+        "shasum": "62f47718f2c0431349c86ccccfff1951fb713070",
+        "tarball": "https://registry.npmjs.org/11.calculator/-/11.calculator-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1193,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbQ2DVCRA9TVsSAnZWagAARYAP/iubdTaweFZCPTqoTKaF\nncBJqcYUnFBEEccNFxUeJUi7B829rWE+CPPVV0j29+0DyylTctWyrLnQ73gg\n99M6nNmS7Uchr8fMz/hKZqGHJOBUlqMo5V3sQpSdWebfV/f6FJnTprOa30Yw\n5slfJuAxFZ1ZIXk+GRof1HL6wmcKlrqI6e+3CmobEL0sowYQdEe7rJFIk6PW\nOGlMM8mG6z3ix1o6FnRL+2ayROY8ZHN7Kp24pT1MiaaMSLHtE7WjyY+v4Yju\nTzVVmvO9vo9PhCNKdYiaUYs0Rm53e13kKfa2Z2IXLYd9WMsUreNGUp9skP8Q\nusUaAImEMVDck9OSOUtyh5WM4sA1QuerWFhMqNj5157mCcLgsLd9lf0NIwfb\niFxnK/rAi0hMZbERVmaWYsg1JnXQOxuO0lWWdjVaNncprkOiK5HIyhkVrs1S\n+m779C9K2qOGwBMGOEpJUM++H8Cww/0d03AxsPwfKbdeMj+Gdl4U3cgpA+GK\nxBWIITQWyKOK5Ljqp0MYyCfL1vQfxQcmhZFTTXgyZqHhndEn0PkYG8po4dJP\nKW9pqC2PSMyJUxzkrJhasaoW0+ml3bQaWo8RGPL779YU9feJDrqou0cOmCYU\nAMGJZrBxS4YufghPBtwuazsmw2EJqWaB7Zq01t0Y9oIgqXd4J2jmMgNq2ODO\nOaXp\r\n=/eo4\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC8mFvxNzO2atXjBuNjX3Ht5pnoqcdbzdRCt4cwzdTGtAIhAJBkH9N/E+W6tGYQWnJqslB2z/HWfWjc5kmoP2VbOUoo"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "sunny1218",
+            "email": "anne985@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.calculator_1.0.1_1531142357281_0.6265777748685926"
+    },
+    "_hasShrinkwrap": false
+}

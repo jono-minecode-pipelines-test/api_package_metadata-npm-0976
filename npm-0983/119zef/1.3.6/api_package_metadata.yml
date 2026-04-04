@@ -1,0 +1,45 @@
+{
+    "name": "119zef",
+    "version": "1.3.6",
+    "description": "119zef",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "michaelrodriguez62no"
+    },
+    "license": "ISC",
+    "_id": "119zef@1.3.6",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-sjTTXbzAqsU+H7ARhfwjWjkTCNfzuG4TLz9J8eH5UfSr60wj34ugr1lZzK0GmnnbweRwl7/9psFTN6fZ6SLxgA==",
+        "shasum": "ccb2fea79d415628e0579b95ced66f54c78bdb8d",
+        "tarball": "https://registry.npmjs.org/119zef/-/119zef-1.3.6.tgz",
+        "fileCount": 2,
+        "unpackedSize": 881,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAGstP6Sm2n1t8RG6u2vtXmoS0yEM5ly1OECd87Ay7jMAiBql2q96ekwJjsHS8csPBV+Iq9PgEW30fyb01GTTf22eQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "michaelrodriguez62no",
+        "email": "michaelrodriguez62no@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "michaelrodriguez62no",
+            "email": "michaelrodriguez62no@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/119zef_1.3.6_1683478708520_0.9208014343505144"
+    },
+    "_hasShrinkwrap": false
+}

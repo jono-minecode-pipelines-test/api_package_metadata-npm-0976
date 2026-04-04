@@ -1,0 +1,49 @@
+{
+    "name": "1101kuxuan",
+    "version": "1.0.0",
+    "description": "\u81ea\u5df1\u7528\u7684\u4e0d\u8981\u6b3e\u4e0b\u8f7d",
+    "main": "hello.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "dell.liu"
+    },
+    "license": "ISC",
+    "keywords": [
+        "\u7ec3\u4e60"
+    ],
+    "_id": "1101kuxuan@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "8.12.0",
+    "_npmUser": {
+        "name": "dell_yu",
+        "email": "137323747@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-W9EaoQpLBJGsybb51SPZynzAWv8IWO58BjxQipUnipBmBI5twvdQ7IzdC2DR845bcAQR1h7l59NxE/f/yFJE4A==",
+        "shasum": "6774400f1080f4db1b439f7c58348c7d0135e289",
+        "tarball": "https://registry.npmjs.org/1101kuxuan/-/1101kuxuan-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 608,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJb2rS/CRA9TVsSAnZWagAAs1sP/3OcV0d+tKsMBWwgippt\n/3i5mdbWGg61LEZLDsNkyajrggMjN970/Ns5SSwc7mD9m3xMjqiLnHsOwQdY\nUDx/Oxk5bi6v+gbog5FIkAilpSCnkmBE/MKcAAevKNSGpVsYEl7/dBkVH/Fz\n+V/w49OtXeqH/44rASXbwj3NFhcGHCZxprD6q78Zos6+9dKVsFLIjfYkDNBI\noS/A5ePiW8ZoyN+aLuEJE+DM+OEkfzd2Fu5X4pgU0S0FMM6O+S6FjZcj1Iw7\nuisQyuvkTwl0zinGNZK+UKrM1HNQcdtn0+1MQGj5LLEaFfRD5VumTBTRE4Tg\nqrnG4/nRktNChBDFmau9eWMI34gLIOuVNAJYqqMiqmxZ3/nN09y2TaP03NZq\nmTwBqY6nE9eGD4gGJ/+Q6IaiDuvcaeDqmtuaPntb3X1TfhwJSTaHsoKlMpq7\ngr1Ar5RXozvIKk5fxuLuXq7Tl6pzrwdrF8ytgcJpMMKV5ZaKa4cErIrV+cQi\nLd1VJL3t6Bxbe2dCCB0hF3juFEC9L9Fh9fwCyPnt/jHL9ig2oXGK5u+187gK\ngfpqYXZ0SuE/K+HdjwvKXHfC3SE5yS9cKhSJ/zkP24fbaLdZ1Z4mlG1ApdtM\npn/7QwOTtNweJSQWbCUvaE8TdJYPKVXFhOFzpq0owLzHan/ZXL152CSyvTyf\nhi16\r\n=fpNd\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCcVizrvrBsoh9seyRzH8QOxxFhmZ/wMF8nMFdmI9GKTgIgE21hig8m0M5Ut7ktbXTgFxiXBhJEFVjx60MHXgShcAU="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "dell_yu",
+            "email": "137323747@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1101kuxuan_1.0.0_1541059774465_0.4584195960550035"
+    },
+    "_hasShrinkwrap": false
+}

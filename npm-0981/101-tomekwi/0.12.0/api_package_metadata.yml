@@ -1,0 +1,70 @@
+{
+    "name": "101-tomekwi",
+    "version": "0.12.0",
+    "description": "common javascript utils that can be required selectively that assume es5+",
+    "main": "index.js",
+    "scripts": {
+        "test": "lab -c -t 100 test",
+        "test-watch": "nodemon --exec lab -c test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tjmehta/101"
+    },
+    "keywords": [
+        "utils",
+        "js",
+        "helpers",
+        "functional",
+        "pick",
+        "pluck",
+        "map",
+        "array",
+        "object",
+        "string"
+    ],
+    "author": {
+        "name": "Tejesh Mehta"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/tjmehta/101/issues"
+    },
+    "homepage": "https://github.com/tjmehta/101",
+    "devDependencies": {
+        "coveralls": "^2.11.2",
+        "lab": "^4.6.2"
+    },
+    "dependencies": {
+        "clone": "^0.1.18",
+        "deep-eql": "^0.1.3",
+        "keypather": "^1.8.1"
+    },
+    "gitHead": "8e819045daedf2c7f6a40a797e6955aaab994f34",
+    "_id": "101-tomekwi@0.12.0",
+    "_shasum": "4cf553d9d638d5827f2f0a267b43b459ec8d80cc",
+    "_from": ".",
+    "_npmVersion": "2.2.0",
+    "_nodeVersion": "0.10.33",
+    "_npmUser": {
+        "name": "tomekwi",
+        "email": "t.wiszniewski@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "tomekwi",
+            "email": "t.wiszniewski@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "4cf553d9d638d5827f2f0a267b43b459ec8d80cc",
+        "tarball": "https://registry.npmjs.org/101-tomekwi/-/101-tomekwi-0.12.0.tgz",
+        "integrity": "sha512-9pGN4eb1vr9Z3a7acLDgJCtH2XhSSq0gjKjz+RkkNSNv64PWV6yeziTP4/XveEJR9yQSwpHk7zmVFGdUNiluDw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFr2kSph6TxwhGby3xRYKqJgzudGl/DRXLl3q8+/5oYUAiB6c0G0koR2ADwnZ8PJ4FacX33emPNwRcjHzB1IRr1YhA=="
+            }
+        ]
+    }
+}

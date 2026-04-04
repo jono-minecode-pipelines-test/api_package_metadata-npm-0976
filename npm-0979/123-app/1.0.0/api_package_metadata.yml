@@ -1,0 +1,46 @@
+{
+    "name": "123-app",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "NPM hinikhil n92j29@gmail.com"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.4"
+    },
+    "_id": "123-app@1.0.0",
+    "_shasum": "1b62e3336bb77b8f49da1405da0b944ab8de6a07",
+    "_from": ".",
+    "_npmVersion": "4.4.1",
+    "_nodeVersion": "6.9.5",
+    "_npmUser": {
+        "name": "hinikhil",
+        "email": "n92j92@gmail.com"
+    },
+    "dist": {
+        "shasum": "1b62e3336bb77b8f49da1405da0b944ab8de6a07",
+        "tarball": "https://registry.npmjs.org/123-app/-/123-app-1.0.0.tgz",
+        "integrity": "sha512-9nzXPsaA28y8an0zIwvALU4Do7Zi0SbOwuF+eDwS5GXM5eVH1M40YaHL8m3nEHFlJZ8uIa69K5kYpcD76eIO9A==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIH7sG+lgdjP91FhKSPwPwIcPbuCJl8UlKF2V5K2rDVtdAiEA/VkkLUIO1bY4VYG+HPYDquZKnJYZdYAm2+y9MSnsIYI="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "hinikhil",
+            "email": "n92j92@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/123-app-1.0.0.tgz_1489254353625_0.42194952350109816"
+    }
+}

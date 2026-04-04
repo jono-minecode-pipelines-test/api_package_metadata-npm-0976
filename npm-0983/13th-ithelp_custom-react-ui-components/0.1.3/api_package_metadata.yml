@@ -1,0 +1,130 @@
+{
+    "name": "13th-ithelp_custom-react-ui-components",
+    "version": "0.1.3",
+    "main": "dist/index.js",
+    "private": false,
+    "keywords": [
+        "react",
+        "react-component",
+        "component",
+        "components",
+        "frontend",
+        "ui"
+    ],
+    "homepage": "http://timingjl.github.io/13th-ithelp_custom-react-ui-components",
+    "dependencies": {
+        "@material-ui/core": "^4.12.3",
+        "@material-ui/icons": "^4.11.2",
+        "@material-ui/lab": "^4.0.0-alpha.60",
+        "@testing-library/jest-dom": "^5.11.4",
+        "@testing-library/react": "^11.1.0",
+        "@testing-library/user-event": "^12.1.10",
+        "antd": "^4.16.10",
+        "clsx": "^1.1.1",
+        "prop-types": "^15.7.2",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-router-dom": "^5.3.0",
+        "react-scripts": "4.0.3",
+        "react-transition-group": "^4.4.2",
+        "rxjs": "^7.3.0",
+        "styled-components": "^5.3.0",
+        "web-vitals": "^1.0.1"
+    },
+    "scripts": {
+        "lint": "eslint src/*.js",
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test",
+        "eject": "react-scripts eject",
+        "storybook": "start-storybook -p 6006 -s public",
+        "predeploy": "npm run build-storybook",
+        "deploy-storybook": "gh-pages -d storybook-static",
+        "build-storybook": "build-storybook -s public",
+        "chromatic": "npx chromatic --project-token=72f541908a9a",
+        "compile": "rm -rf dist && cross-env NODE_ENV=production babel src/lib --out-dir dist --copy-files"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app",
+            "react-app/jest"
+        ],
+        "overrides": [
+            {
+                "files": [
+                    "**/*.stories.*"
+                ],
+                "rules": {
+                    "import/no-anonymous-default-export": "off"
+                }
+            }
+        ]
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "devDependencies": {
+        "@babel/cli": "^7.18.10",
+        "@babel/preset-env": "^7.18.10",
+        "@babel/preset-react": "^7.18.6",
+        "@storybook/addon-actions": "^6.3.7",
+        "@storybook/addon-essentials": "^6.3.7",
+        "@storybook/addon-links": "^6.3.7",
+        "@storybook/node-logger": "^6.3.7",
+        "@storybook/preset-create-react-app": "^3.2.0",
+        "@storybook/react": "^6.3.7",
+        "chromatic": "^5.9.2",
+        "cross-env": "^7.0.3",
+        "eslint": "^7.32.0",
+        "eslint-config-airbnb": "^18.2.1",
+        "eslint-plugin-import": "^2.24.2",
+        "eslint-plugin-jsx-a11y": "^6.4.1",
+        "eslint-plugin-react": "^7.25.1",
+        "eslint-plugin-react-hooks": "^4.2.0",
+        "gh-pages": "^3.2.3"
+    },
+    "gitHead": "d011699eb4a6e583ff97451ccd6116dbf7059dcd",
+    "description": "## Installation",
+    "_id": "13th-ithelp_custom-react-ui-components@0.1.3",
+    "_nodeVersion": "14.17.0",
+    "_npmVersion": "6.14.13",
+    "dist": {
+        "integrity": "sha512-nRZ4/OCbXIsVdIDUxIw4qFIrrCjRW/8Y3U0lhs2WJLP3w+7OshOmm+pezqRtoeaFDN5q1P44cY7/oL7zYqCOrg==",
+        "shasum": "03e973bd908f34793f7a7ae2f00ae3b4ebc8017f",
+        "tarball": "https://registry.npmjs.org/13th-ithelp_custom-react-ui-components/-/13th-ithelp_custom-react-ui-components-0.1.3.tgz",
+        "fileCount": 2,
+        "unpackedSize": 3367,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDikLJPhv/TK2ONtk9zM8QhdglLnaQXSBleQFePWTv6jgIgaLADsJf4hju7/3gQmruIGRjSni6Wp5RFmvPMRpMCnlc="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjL/NvACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmry+Q//TQT3VrMgpv77CHNtWshYoJts0+CW0hA3S7LOg4wnQDVs1XFq\r\nICpkA4WHDiM/zCFdseEXcoeFAYTHacSwVUFZW+laeSh5U0+ZaA8Li4WI03ZH\r\nQ8Kc98ksJ98dMy8xTQxSOhT8c9L47Vq6hMnPHhkUXypttGgeSe5Fs1HTfj80\r\nLaNWol6ueCsCyTqBxZGPhnNp3va3oEbVeW7M669TcSRDJRthaDFoKg8wiL3D\r\nmRj/W+foUjwCZ59LdUeA6bsy67V/enj7F6bQdrVMerSz2iJy/spmf9v23RVF\r\nz7TbD0zlHXVPWyZ+kFB7abugpQEghIzIa7XacJlJaAQoVl+mu7uGkcr2w7F1\r\nZQXYJj/w7iA98oQbyX50bviqp13oOvS1tRMchNphX9KFR5b20VuaT3o9VZda\r\nv10jgEObh+Ocov2V7vFvuK5amrIXgBeOP4ja6Aqj6+89k8dvFztJG5B35edG\r\nBSiM7IW+uwJzUsVpb5aTpqbslG4qYL2UINOM7lYE2AE9Bhnbx6wsLmfcWeYo\r\nehOnAnvH5PGbfL/3WwBKxqCWQcKsjcjZlKff+f5uQqg5xUboOU6x8ki//6Ve\r\noPZcIVEUNtqRbd0Yk0jzqupickCJgxzhnYJe9YrXu4k54xA7+QzKu6P+AurQ\r\nXW/i5x/WJm5MtD5w1/W12KBkIrU1OtM2HLY=\r\n=6Xbg\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "taiming",
+        "email": "eefozeo@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "taiming",
+            "email": "eefozeo@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/13th-ithelp_custom-react-ui-components_0.1.3_1664086895039_0.9150606685086238"
+    },
+    "_hasShrinkwrap": false
+}

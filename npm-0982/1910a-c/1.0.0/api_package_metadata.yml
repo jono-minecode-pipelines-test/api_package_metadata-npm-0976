@@ -1,0 +1,45 @@
+{
+    "name": "1910a-c",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1910a-c@1.0.0",
+    "_nodeVersion": "14.19.1",
+    "_npmVersion": "6.14.16",
+    "dist": {
+        "integrity": "sha512-IJzAXZ0k43WkzyW7Z+4hEtFDuvZLx/rls5TAspGvo7TBlbKPzYzI1TrkBE5Y6Uidy1g5MOjqOmYdROkCGK6w0w==",
+        "shasum": "b9bfdd1813c1386bf28cddefd4dfa18bc98880c5",
+        "tarball": "https://registry.npmjs.org/1910a-c/-/1910a-c-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 241,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHKBh8SQeKqrpUZMOMU067gVT7nAkHzeji8nB09yB9rPAiEAwUGjyNOb+rFTwrMrMyEk5GJiTVA3fAQdcxTxoSMamKQ="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiXszbACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpB6Q/+InZAbsi6F4l8p3Jhgtl7FFq2OyP/RRaGTxmp4P1dEtZkhoC4\r\nCB/5kIly9DwytKnRTyAsQUucaVi6EjZpr4aRFJzEaV7BzWSAOq+xYJ4JBwMe\r\nkSSHFDIpwFDcgP5rZgCiA5xhx2Hh7kp4P1GqdNtQzMdtO8RJGI47VyZxK5st\r\ny9qtSMab4QuMPSMQtjNs+zo7Z1copbSSUEVlsuZZfV0slCivTsHvn8h10UIQ\r\nSBlvr1802N3A7jV33y9zToYFUc1Z2/i7AFFS6/yoNf7AobmV66FKUubKw7ew\r\nlEKlU8owcp4h0nSwHAoJEf5pyVKNlsX25dMIiNAT8xJE7gmOAmkfVIJXn/+R\r\nMB67l1BFlo+fZ+b1aVdKahJHWCF1SdFur4hq7sAoi/+63jgpnkPURCMOuL3s\r\nqyroi5euL4VcGSX7Q4p38BlbkjXLewSm6WeVjnPDJJLU1L1+Og42Ubko862e\r\nnW6TFzTMeXnS4rAVHrSVxadZK/LRAubk77GVdntUCTEamB/G4f0/baLtP2G0\r\nTVFC3GN7MehyQ25fOtO6E4oNSCWciMyB1qe74VRmzr1ymFAlasjgqLvgctNE\r\nL7TYF1vuCUBw4FTlo8hLQY84SJ7mmTQBUwO7g8VE81Mtx80hcbfymKIBUswQ\r\noobFOW4SdGrqDKrsrkH9r7aKOucWdGJky34=\r\n=Vxe9\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "xiaodimei",
+        "email": "2568262914@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xiaodimei",
+            "email": "2568262914@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1910a-c_1.0.0_1650379994998_0.18887979998560755"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,50 @@
+{
+    "name": "1901aa",
+    "version": "1.0.1",
+    "description": "\u8fd9\u662f 1901a\u73ed\u7684\u6d4b\u8bd5\u5305",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "it",
+        "ajax"
+    ],
+    "author": {
+        "name": "tx"
+    },
+    "license": "ISC",
+    "_id": "1901aa@1.0.1",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "11.1.0",
+    "_npmUser": {
+        "name": "kansir",
+        "email": "3491891671@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-uj7jMIajYSb/SQK8NvQAYImMCG+ZvtGHbXhKZH4FIBBMWn3X7Hs4DunNBJkVp0ZDtVRl8cefOxZRPBVfxdPN+Q==",
+        "shasum": "ac475add4803cd6d002f4569ef5748ed84e1ec66",
+        "tarball": "https://registry.npmjs.org/1901aa/-/1901aa-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 511,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdGv6DCRA9TVsSAnZWagAAqkMP/014LcCrxMQqfgjCeZfl\nwQ5ZaPvM8dqdU/ydtS+fg/wdzTMy3PuIvsXUImvYP0IKQ7szCtRAzoXZO0Dc\nMkaEUkAe4nujlWAFrLUgWzUvVzkO87lyijJKhLm9GB5EVdr1afZ82KZ5LyF6\n6gUQ8gFhYC/UHsoMIG/iZeW5/nNGtEdMg9HwKP8w/5trFdYOgessy6SbOH+9\nmtZ2KdNdVh74rwNMt99t/3GUJkJ2pZHTxbZi2NOnxcyxbNNcw10ZsaC15EOm\n6DVkM8VGaoP4YNyaaGqAw3dDJPlq9kuMeJ2TZBiM+i8oYhAIh2gmMKTaxY/y\n1lxQuBd5kM3s1v9ncN4Ho+dHODBO1uxyTl12S2dQGvybchfrHk4BP2XcVPAF\nU+IrzwmfpczHLPkSDCVVo8q9ozTcHPK4PJ28HX/4zFu116XD2HIt9Uo575NA\ndHLCzFQ5k1XzE8HWtazOpVdfP+q43TriuCZeuJLa7Na3u5yNuKco7oNpHHyA\ncWFrNXildbdkeTo4hWPDBW/gn3+16ZQv7wIlIb6ZI0Hj7Ank2sZ8tOmRscCW\nXBW5AP5LTKG4+hWrDgiLNBQnvmZp3c1ULzWW5+IcYg7nG1ENg7tGGz+3lH76\nRF5sXsbNTYLGEKAJDaPLccnE5QdQoUE20Z0zat8M+zeQ2PLta/I/wO384kUz\nSznA\r\n=2vrW\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCQSJV9ZDYZxENiGse8BJ1YkBd2nS4Xpm4nlwI1fXELywIhAO+kdYjn5zkS07MTQoWZQl1Pu3gGqIlpBUQXyFNGRum5"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "kansir",
+            "email": "3491891671@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1901aa_1.0.1_1562050179183_0.567892972563927"
+    },
+    "_hasShrinkwrap": false
+}

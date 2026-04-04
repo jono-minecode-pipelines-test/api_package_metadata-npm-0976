@@ -1,0 +1,55 @@
+{
+    "name": "18wahajaliatm-_l",
+    "version": "2.0.3",
+    "description": "atm machine",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "18wahajaliatm-_l": "index.ts"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "wahaj ali"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "18wahajaliatm-_l@2.0.3",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.1",
+    "dist": {
+        "integrity": "sha512-XIHFT3oaPCiw56g3/yuAZdZJaL7pJJJ7eB/+yf6/T1cKkUbGa602MwFK4YY5RihoEmUMbNu2sJCFjSIearmZZg==",
+        "shasum": "4fe7d3dccd49b517dc768aa32973d743a8110763",
+        "tarball": "https://registry.npmjs.org/18wahajaliatm-_l/-/18wahajaliatm-_l-2.0.3.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15783,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIA7oxmzAqKjRAHgFjKsI1D1sRcIz0K8DzVv4/N9IW8cxAiBvXhNhwGmr1ctef0mTi4GbtTXdG8aeP9f7orFVtq9Z3w=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "18_wahajali",
+        "email": "wahaj0574@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "18_wahajali",
+            "email": "wahaj0574@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18wahajaliatm-_l_2.0.3_1713358037579_0.7774128883216618"
+    },
+    "_hasShrinkwrap": false
+}

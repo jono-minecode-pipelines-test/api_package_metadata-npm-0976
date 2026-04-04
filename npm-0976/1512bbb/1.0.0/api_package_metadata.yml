@@ -1,0 +1,44 @@
+{
+    "name": "1512bbb",
+    "version": "1.0.0",
+    "description": "\"zheshibao\"",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "test"
+    ],
+    "author": {
+        "name": "1512bbb"
+    },
+    "license": "ISC",
+    "_id": "1512bbb@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.0",
+    "_npmUser": {
+        "name": "zhangfeghua",
+        "email": "963845701@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-/nOxTt7jZp581k134iDCy0S/qN44Av7AveHSVkOvcFWTS/Edz4gIMlCS+dGAzn135V+QHOdPv++HnMzWq380Cw==",
+        "shasum": "9613b295abccec4a6c32382e4c78ad65ff913cd6",
+        "tarball": "https://registry.npmjs.org/1512bbb/-/1512bbb-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDBF2MorRhdl+5jwO3N+FbztepYGwo3KpnHeaPb73lbvAIhAJlKP7Bo3BfD7gPGYYnPXg4x36JA+WtuKKwXg9cRYcpe"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "zhangfeghua",
+            "email": "963845701@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1512bbb-1.0.0.tgz_1511871189196_0.23349540447816253"
+    }
+}

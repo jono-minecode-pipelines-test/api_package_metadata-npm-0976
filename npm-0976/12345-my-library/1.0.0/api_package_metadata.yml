@@ -1,0 +1,38 @@
+{
+    "name": "12345-my-library",
+    "main": "dist/bundle.js",
+    "version": "1.0.0",
+    "_id": "12345-my-library@1.0.0",
+    "_nodeVersion": "13.2.0",
+    "_npmVersion": "6.13.1",
+    "dist": {
+        "integrity": "sha512-wR2qKrgt2tf2xYLPONL5kv61fvrrn/XRrErvpY2Q1cy7GVkb4Yd7Lzj3sWqfzzINojL2If5x9SKoOqzrbd29nw==",
+        "shasum": "7d1b1ddd48eb6e59e11a2211f111cfec0db75aa8",
+        "tarball": "https://registry.npmjs.org/12345-my-library/-/12345-my-library-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 480,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeJE8QCRA9TVsSAnZWagAAhVAQAIVtBvM+rXzIGAXDcI+z\n1fVfpxoP8nPGMEWiS8XLcLTjTSK8FRWR0NDwVfqrHL+nev4DW4NxMSmRmAPU\n6YD8xOuOW3ackmVxp7gciRN2BK5kPlYwIuW2EC6lLaGt4gCg6drPKEGPQ3uU\nZGrj579Fj37H2ZPNygDrkbgUzcYDmPoMCarKfulriuJQDg3yjpUJKH3qH3TC\nhw9PnWCwQm6rNsiLxkfUA+ctQ6Ln7jbZsdlsvR6blqLEkCZsnozU3Guc2xt0\nDjWVYvCRHyNRX1mPswMxQjcOJ/JUpT+v5QVGR5p8Xtz73oNo5IeZxXX3uDMd\nw8nHi84gXWcgwyPNVIUhBYa/vOCHOBUtJC2A0itTvJTf460SSdRyWNHnQhSh\nwjEqd84D/JHC4Ob4oNjWDnlSSDrIQ1PZjLQNVnt7uG9SEhy27N9kQJeMkz0j\nDQSqB2wYT03beA9AjrH0qJmW4zGXcrt7kHj1sABXKXqwbK22KkseAb+N38vY\nJ2Fb/G/zmVxYs4nKvW1rQUXpFm26rDTY+HIfI19EqRUUTqzU2IkYLktchxQl\n/LoUWTNPqwW2benk1QJ/5Br7D6FzVRzgaG1jGqOUCQzN/NJp6ktSBevtDZKG\nVc31fly39wSp5a5iNjvbw5eGIgZKJNvrw5QeMi9cZJOoqJ0aAwB/Ad8bNfPk\n0Qrw\r\n=F+QU\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAqfG6pMZx4zUaCQzM7kiOr0XTi10XbURa/nk+eO2rtrAiEA1hA9hvH9qemN8wyryuPlA43BcK99G5bU0enJ8G1avNo="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "vgvinay2",
+            "email": "vgvinay2@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "vgvinay2",
+        "email": "vgvinay2@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12345-my-library_1.0.0_1579437840128_0.3924627199941"
+    },
+    "_hasShrinkwrap": false
+}

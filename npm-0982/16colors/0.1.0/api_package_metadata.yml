@@ -1,0 +1,70 @@
+{
+    "name": "16colors",
+    "version": "0.1.0",
+    "description": "16colo.rs ANSI art archive utilities (placeholder - real package coming soon)",
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/effect-native/ansilust.git"
+    },
+    "keywords": [
+        "16colors",
+        "16colo.rs",
+        "ansi",
+        "art",
+        "bbs",
+        "archive"
+    ],
+    "author": {
+        "name": "Tom Aylott",
+        "email": "oblivious@subtlegradient.com"
+    },
+    "license": "MIT",
+    "gitHead": "5db2e2c6b51f142cb8fb78a838a43d40ed11cf77",
+    "_id": "16colors@0.1.0",
+    "bugs": {
+        "url": "https://github.com/effect-native/ansilust/issues"
+    },
+    "homepage": "https://github.com/effect-native/ansilust#readme",
+    "_nodeVersion": "20.19.5",
+    "_npmVersion": "11.6.4",
+    "dist": {
+        "integrity": "sha512-hVdhrhQm1FAFVp9/+5vbqTuLYO9H9ruWgpzoCVc/dwrXlFTs8mKQGr6qhbD2gH2Xm2GzmjgFDbiIhRqOuZIpUQ==",
+        "shasum": "8dbed83216defef8ce7afbea0ba774d3e4d028a0",
+        "tarball": "https://registry.npmjs.org/16colors/-/16colors-0.1.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1546,
+        "attestations": {
+            "url": "https://registry.npmjs.org/-/npm/v1/attestations/16colors@0.1.0",
+            "provenance": {
+                "predicateType": "https://slsa.dev/provenance/v1"
+            }
+        },
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIHj2xbeNj5WVx2vpP0wHxIQdDqoys1zzYNTmeZlrClYEAiEAtiQQxL6dCfjLgXOuwKHjCh0MsPP7KbqZn3fw8dnPeM8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "GitHub Actions",
+        "email": "npm-oidc-no-reply@github.com",
+        "trustedPublisher": {
+            "id": "github",
+            "oidcConfigId": "oidc:79bce837-a1ec-49ba-994b-fcc99f299786"
+        }
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "thomasaylott",
+            "email": "thomas.42@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/16colors_0.1.0_1764448623554_0.7919660113869929"
+    },
+    "_hasShrinkwrap": false
+}

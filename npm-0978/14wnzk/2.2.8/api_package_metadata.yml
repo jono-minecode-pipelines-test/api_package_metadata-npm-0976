@@ -1,0 +1,45 @@
+{
+    "name": "14wnzk",
+    "version": "2.2.8",
+    "description": "14wnzk",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jasonmartinez22kl"
+    },
+    "license": "ISC",
+    "_id": "14wnzk@2.2.8",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-SWpPuXNmFnzue4M1vXTYER7SPowf4NoMyXrryPZfR8jhtJLVbMk3U2PeIFbjSk7iVTSIGoezUgA5OFkedD7iPA==",
+        "shasum": "ffb3106f146b8111acd3eadf9155c4233c43d859",
+        "tarball": "https://registry.npmjs.org/14wnzk/-/14wnzk-2.2.8.tgz",
+        "fileCount": 2,
+        "unpackedSize": 948,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBH+S5gb2j7z16jMDmbzkqkUZ7oGD9ewHm36vzMUgUR5AiAVX2Ih/eQqtBA9poF4VF6C/bDy5WfmUJqDWfuwSBTsKg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jasonmartinez22kl",
+        "email": "jasonmartinez22kl@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jasonmartinez22kl",
+            "email": "jasonmartinez22kl@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/14wnzk_2.2.8_1683468573057_0.4925482828453993"
+    },
+    "_hasShrinkwrap": false
+}

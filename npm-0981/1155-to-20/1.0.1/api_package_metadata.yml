@@ -1,0 +1,77 @@
+{
+    "name": "1155-to-20",
+    "version": "1.0.1",
+    "description": "ERC 1155 to ERC 20 converter",
+    "main": "index.js",
+    "scripts": {
+        "prepack": "truffle compile --all && truffle run load-networks && truffle networks --clean",
+        "test": "truffle test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/gnosis/1155-to-20.git"
+    },
+    "keywords": [
+        "ethereum",
+        "smart",
+        "contract",
+        "token",
+        "adapter",
+        "erc-1155",
+        "erc-20",
+        "converter"
+    ],
+    "author": "",
+    "license": "LGPL-3.0",
+    "bugs": {
+        "url": "https://github.com/gnosis/1155-to-20/issues"
+    },
+    "homepage": "https://github.com/gnosis/1155-to-20#readme",
+    "devDependencies": {
+        "@gnosis.pm/conditional-tokens-contracts": "^1.0.1",
+        "@truffle/hdwallet-provider": "^1.1.0",
+        "chai": "^4.2.0",
+        "chai-bn": "^0.2.1",
+        "dotenv": "^8.2.0",
+        "truffle": "^5.1.42",
+        "truffle-plugin-networks": "^0.1.0",
+        "truffle-plugin-verify": "^0.4.0"
+    },
+    "dependencies": {
+        "@openzeppelin/contracts": "^3.1.0"
+    },
+    "gitHead": "744c2edeb26f73d06341524658fbc0fa89c51a03",
+    "_id": "1155-to-20@1.0.1",
+    "_nodeVersion": "14.13.0",
+    "_npmVersion": "6.14.7",
+    "dist": {
+        "integrity": "sha512-hd5DT/uO6IWU2tMYukQx3U6Lro6GQM02Uv7q3tAEpxJp7H4/K0leWW8VzkhYhgu0gz0FjiKQhF+DUQ63bhf25w==",
+        "shasum": "68ffc5eb44bdf5ef1105ff74fc24295e0770d4f9",
+        "tarball": "https://registry.npmjs.org/1155-to-20/-/1155-to-20-1.0.1.tgz",
+        "fileCount": 10,
+        "unpackedSize": 1423629,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfey1vCRA9TVsSAnZWagAAyREP/1ECz3LYBEtUWFOOyMhR\nNODIp9iitiOr7WP52dwVC9uKlyntJudRoc/s54RNn83sMs3LgoHpLiB18mf6\n3D2i8xC7D0H7HsqBBedBzOqxW2boDUIUxDW51ihymRBwYsRe0NqXMbfZaIEg\nqiNTz4uMqjF7wkg2zukYL5vV3MWfm3bReLl+N6wvNVPegmN+ZpFqhiv4joCb\nTsY31cFDG3lrAkAlX5JWRTZcjx4DB4ltz3ce75+pu3gbWDnQeIDvFImREqLX\neKtsuSDCpGFcPaRI+50XWJVZtd0vi5HQLsk6o7HJ/CZc2qi/yNEgijdpqUFb\noOPZI9YIYq8+pwgcZvgPout1nPq1cX6GHjAylsVI9UG/6M8P/TLwvhWSHaWQ\nSNzN2MqfxwZ1G16mryGqsIzo6oeOXjePgo4N8IcTwRjoI+zKQtimlgLwptes\nDKWIR7M+kHBmcW0BH3STny3hETH2TMmcI0/h03Szrh8hkTbVT2csVw65OR0G\njIKtFJzaR8q2JV5Jnk8KFacZhxFclHjXq2vlOFXrrd8YXQrDXvv4H2ZXi+b3\nHP3qhFUkJXVpe3yfbrMasrtYj8u44hK3uwvcDG7RsGnZyQDMBz1+mMNzm/yo\n0k97pi2h/0G8Me4NFJ5goBpOIVZCCwnIrTMJ/QgCr2aamczxAPCr/RPCtnvM\nXUmC\r\n=kboH\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICO2ZVs31dDYd/9Tp1XD9r3TIw8ZOTurffI/dKvieLs2AiBIjpzGbxdvOa8g2SgEH20ibm1fsDJOCnYxazGZrtr2yg=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "alanlu1023",
+            "email": "alanlu1023@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "alanlu1023",
+        "email": "alanlu1023@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1155-to-20_1.0.1_1601908079001_0.4982660519358162"
+    },
+    "_hasShrinkwrap": false
+}

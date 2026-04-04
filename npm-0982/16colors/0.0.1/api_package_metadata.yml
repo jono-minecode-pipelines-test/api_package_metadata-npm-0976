@@ -1,0 +1,60 @@
+{
+    "name": "16colors",
+    "version": "0.0.1",
+    "keywords": [
+        "16colors",
+        "16colo.rs",
+        "ansi",
+        "art",
+        "bbs",
+        "archive"
+    ],
+    "author": {
+        "name": "Tom Aylott",
+        "email": "oblivious@subtlegradient.com"
+    },
+    "license": "MIT",
+    "_id": "16colors@0.0.1",
+    "maintainers": [
+        {
+            "name": "thomasaylott",
+            "email": "thomas.42@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/effect-native/ansilust#readme",
+    "bugs": {
+        "url": "https://github.com/effect-native/ansilust/issues"
+    },
+    "dist": {
+        "shasum": "9a02a62bfe2b63f9e12ca03e538eb37ad4e3ef8b",
+        "tarball": "https://registry.npmjs.org/16colors/-/16colors-0.0.1.tgz",
+        "fileCount": 3,
+        "integrity": "sha512-XeIDmMIUbzHihkhaNwDxzUpkZ2FaBfU7YfN9V9YV+euTdUpArZp63zy5uzvFqdq3rFLhCFl63WSxpZHM9M3p+w==",
+        "signatures": [
+            {
+                "sig": "MEQCIBJGPQ76dP7DNDbr117sxHeZCGZL2H8gfPb+0cjAePz6AiB4fkZ5r8ixlw2epZwqMMJVGTEqEHpZmT6nuk6+HtOQVA==",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 1013
+    },
+    "main": "index.js",
+    "gitHead": "2c69e21fb05920408d02be1c5079737b6efd80b5",
+    "_npmUser": {
+        "name": "thomasaylott",
+        "email": "thomas.42@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/effect-native/ansilust.git",
+        "type": "git"
+    },
+    "_npmVersion": "10.9.4",
+    "description": "16colo.rs ANSI art archive utilities (placeholder - real package coming soon)",
+    "directories": {},
+    "_nodeVersion": "22.21.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/16colors_0.0.1_1762042483968_0.9296904377314787",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "name": "123_first_1234",
+    "version": "1.0.0",
+    "description": "test",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "ashish pareek"
+    },
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ashpareek/npm-module-creation.git"
+    },
+    "bugs": {
+        "url": "https://github.com/ashpareek/npm-module-creation/issues"
+    },
+    "homepage": "https://github.com/ashpareek/npm-module-creation#readme",
+    "gitHead": "7e9eaa493b80c5e97904e542de1b6f899a155dec",
+    "_id": "123_first_1234@1.0.0",
+    "_shasum": "c75c66e9fceded0aea44433f6267b1f3fda2af37",
+    "_from": ".",
+    "_npmVersion": "2.15.11",
+    "_nodeVersion": "4.7.2",
+    "_npmUser": {
+        "name": "ashpareek",
+        "email": "ashishpareek.ap@gmail.com"
+    },
+    "dist": {
+        "shasum": "c75c66e9fceded0aea44433f6267b1f3fda2af37",
+        "tarball": "https://registry.npmjs.org/123_first_1234/-/123_first_1234-1.0.0.tgz",
+        "integrity": "sha512-3e5J/C6vv+qkrOhhIYf40cSlLGU7D56F0qvAjodGuZXCIgxNR0F0FhvkLPgpJXUC6Y5dFhrC7MD60XzCQrOoDw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIG3pGhNx5dP840DzgKHa/oZascbyGk9JDo0OrKhQvSofAiBDaFzKVRgcu/wDDFrKVUsMnGB8La787Yaz4f1ehts9/A=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "ashpareek",
+            "email": "ashishpareek.ap@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123_first_1234-1.0.0.tgz_1499688004000_0.8409302299842238"
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "dependencies": {
+        "hardhat-scroll": "^2.2.2",
+        "ruddyzk": "^0.3.0",
+        "akmaloktav": "^1.1.5",
+        "alvinlm": "^1.1.6",
+        "punjara": "^1.1.5"
+    },
+    "name": "11-bencang",
+    "version": "4.2.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/lava-ncsss"
+    },
+    "keywords": [
+        "f"
+    ],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "11-bencang@4.2.0",
+    "_nodeVersion": "18.15.0",
+    "_npmVersion": "9.5.0",
+    "dist": {
+        "integrity": "sha512-JoJne3aIsVLsY6YQbQ1q6mIHpfbrzUEW9TpVwpwu9jbJIrfXxlpmUr0kxL6l6+pmwZXY8CvfCjlVla+pFYRE4g==",
+        "shasum": "402274f3c601482f43f7d5494c8e3ba11a64c3bf",
+        "tarball": "https://registry.npmjs.org/11-bencang/-/11-bencang-4.2.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 467,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICk/5ER7K0exR4d5MLkCXSyCjmYKVhqcPTSWcmRa8Eq6AiEAoTAVoACnmqyf4zpa1kX8Etq5oTNY3x1Om7ruYt11xTc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "alestisanc",
+        "email": "alestisancitra@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "alestisanc",
+            "email": "alestisancitra@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11-bencang_4.2.0_1717212381664_0.7856862633107433"
+    },
+    "_hasShrinkwrap": false
+}

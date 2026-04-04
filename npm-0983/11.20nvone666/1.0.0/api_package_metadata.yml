@@ -1,0 +1,45 @@
+{
+    "name": "11.20nvone666",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "11.20nvone666@1.0.0",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-0S2ypmpUIORhkgLSleaaGkOroB6+r74LmZUlsPuzXpbedN2A8XcBG99nTQW33Jp23t+Y0Isemr1T8HBm7CkDcQ==",
+        "shasum": "ee85ed8e3530bb809a992a54b1136eda493d3075",
+        "tarball": "https://registry.npmjs.org/11.20nvone666/-/11.20nvone666-1.0.0.tgz",
+        "fileCount": 8,
+        "unpackedSize": 3160,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhl5BpCRA9TVsSAnZWagAALEoQAIbYRgyN93mlKfmIls8P\nqRAW0u0uT4QVxH69nRuKeTskW2Cy/TyLIC6ac/vmNtIvGXdxKspVfQ+rPkca\n2SXcEfqRSz9DfVAa2N9wO3PlBwrnHWx4NSsA4N3YRYthtG9UOpVcbEZAN6lv\noyboZM0p0phX5LYoJ7d6tunEMyqT5CLQTBiAZdWn4t9/g01oF+qTf3MNF7Hr\nqXS+U5bwKs38qgwCoQr/1r7l45wFiGCV70tUYPXhTShX/VEB6CoWbhfy5/AV\nXNJx/CoT/DGGBuhw4SW9yUqFqDzrov3phNdUoX+Id+zu7oe5Li6ymaPHmfLO\n6HzgjvR0yc1WfKVeGH5ttwPR5f7rmIFaeSBTNEKfIthrDL9vZpbN8zMYwL8A\nXYQbKC5DiKYoUnRMhjEDm7XT93yAV3CnBOvUpSAsoo22bsiacIsyuLPOmLZs\nokXWu+7mwe6833NZzZskGZprZUn2Qbd7xtXLFxpv9o/m35TjD6FlezBpI3tm\n5qjHHStQgZ82SBB7PPHPxlseFJTaF500lco2oiukS34ZXmAZFGS9epY502Vz\nwtjwPt4g9o1gDTV/mUi6VBdpTE+SeIoifxz5MgxToToGBcM0IYOxVX7VtAj4\nNhcSM2UfNnUgClSCpkjJ1rXIFhyeBOk1KGUKtxMqTQrWG0ZjfAwa/RnK0zt1\nJmok\r\n=HTSx\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIH7ygP+urnOpaW76P2ubSLVhgv1D7uHP4WdhKMJLu7LIAiBETa7girZtA47PRxkL+NmK9OOsKbDbA59o8X+SEMA73Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jijingyi",
+        "email": "3209747974@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jijingyi",
+            "email": "3209747974@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.20nvone666_1.0.0_1637322856968_0.41944127844478585"
+    },
+    "_hasShrinkwrap": false
+}

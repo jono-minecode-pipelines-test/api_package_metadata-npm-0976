@@ -1,0 +1,56 @@
+{
+    "name": "19.8.2023asbcd",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "19.8.2023asbcd": "index_object.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@types/node": "^20.5.1",
+        "inquirer": "^9.2.10",
+        "prompt-sync": "^4.2.0"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.3"
+    },
+    "_id": "19.8.2023asbcd@1.0.0",
+    "_nodeVersion": "18.16.1",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-/buZr96j6WfZvNvqW/XVYzn5VsLaXfm2i9VYz21FAdd51PIHlNiLhb+ldUk1mGjbq0QMKiVjVxXsrOmj1BdpdA==",
+        "shasum": "da40bb2b0cbb746d9c197804b3d0a9308d3a2c3d",
+        "tarball": "https://registry.npmjs.org/19.8.2023asbcd/-/19.8.2023asbcd-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 20309,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDq/sBDeTGZjnPxmdCr3nqP4Oc0yc0j8+F6ptzTmpxn4QIhALhqdxGielmvLGL68jwU2HyLXRw9j13ddw0OrB5gAD64"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hassan1981",
+        "email": "hassan.shahzad@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hassan1981",
+            "email": "hassan.shahzad@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/19.8.2023asbcd_1.0.0_1692429525485_0.20294698932288968"
+    },
+    "_hasShrinkwrap": false
+}

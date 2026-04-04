@@ -1,0 +1,44 @@
+{
+    "name": "11lbx",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "11lbx@1.0.1",
+    "_nodeVersion": "18.16.0",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-mAps4xm2A84PAm0GRKq/QAKNHGU+iNBcuYI8oshiIfXCSS4wehqDfAheFR3pcq2evNK+82nKAIZ+v7dGd40gGA==",
+        "shasum": "c6977bbb419ff977a4a40f71ff7f42097d6dbd46",
+        "tarball": "https://registry.npmjs.org/11lbx/-/11lbx-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 221,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDEeA6uorbjWK2NEc3y5CdqotK8TTd32VIfiGdTMAfPwgIhAIEHJU3kAQ+G5A127zxMvU2WEwNdMBBwE+pZvIi3A+rm"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "lbx1111",
+        "email": "3379334119@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lbx1111",
+            "email": "3379334119@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11lbx_1.0.1_1689572200434_0.6828812064462662"
+    },
+    "_hasShrinkwrap": false
+}

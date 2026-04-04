@@ -1,0 +1,51 @@
+{
+    "name": "16_webpack-basic",
+    "version": "1.0.3",
+    "description": "",
+    "main": "dist/webpack-number.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "html-webpack-plugin": "^5.5.0",
+        "lodash": "^4.17.21",
+        "webpack": "^5.72.0",
+        "webpack-cli": "^4.9.2",
+        "webpack-dev-server": "^4.8.1"
+    },
+    "_id": "16_webpack-basic@1.0.3",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.3.1",
+    "dist": {
+        "integrity": "sha512-FQMsReRj3ZanWPl2A5CUsVa/67W8LFtFb1rOqCHB3xP4n2NKHuN/CdMRLAjCU9J3enAZY3JkD3rhScUQb+S1Jg==",
+        "shasum": "cccaf3cdcc03e6c3a41ff29ec9cb4ed709809a55",
+        "tarball": "https://registry.npmjs.org/16_webpack-basic/-/16_webpack-basic-1.0.3.tgz",
+        "fileCount": 7,
+        "unpackedSize": 3311,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHCDe2Igk+PsHvzlDw3Di3QSL/ZQ8sK0Wv1fkrRbkwXQAiEAotYrtBTKWgGcgB9YrRfzgAYUxwQODywCErEEkJ4ck8U="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiWSDxACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrHSxAAhV/8CN6yRBqtgs8q0Hg8qcrjBHRSOWsqCUB7CCoXJzWoORGu\r\n2neLhsjy6A8f1O7VilOmJPwpRgMGlJlB2bTkhJwo6R4y1+eosOu0JAfbvsxW\r\nXluyGIG9STU2t40wkNKOZPmSl+RloY16NarhRmzm25Xsyh3yiNQ+HlxREQCX\r\nQB3hMl3Z5ipSnVMnrPpLBwm3GYmT6qacn5D/l9gWQ0HPFGtDvmRvRV57q4+x\r\n38SAYblKXiDBL892WNcuMik5xcCWGeoboxGJB5X2yrdpWFqzj1ja3ADmPMJc\r\n8juCThZGh//4MVRP3He1OSkMnsnUJE8xWQkFEuVGKaVocWtORkFJwTLhEHq5\r\nyXmFrSf6ZGOaSpzpuwHV2AWsEoZQrZBRB1wZlZDGLvfsrWXSVbpKWE0AvKhm\r\nBXYuN1ziv3QBPd6QTk34tQuk7wpMOWRzOjnX59yyfvsNt0bpTp2ZRIEFAkBw\r\naJlZoARmMNyaqyLNgtvp/G8MPb1kctWKhgCCfFsUWqPY2htkqFAs7Qpzwldu\r\nNMByMhTdrTI8rzFYHMOak0mzzb1w1BLFx+x4o4w6l4M1r51EPe2CBt2nyiwO\r\nCp8u7d15HuDKxTlHoi4+b65oCMN5WE9niXZwNYjY1GMaRUK2+w1ziAxBhQYB\r\nI/rrMGxV/9420KpbZ5ueXBWI9UtJSvegXhs=\r\n=TTs5\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "czy6666",
+        "email": "1152925688@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "czy6666",
+            "email": "1152925688@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/16_webpack-basic_1.0.3_1650008305770_0.47116903514075115"
+    },
+    "_hasShrinkwrap": false
+}

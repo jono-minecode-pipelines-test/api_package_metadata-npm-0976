@@ -1,0 +1,55 @@
+{
+    "name": "19_guess_number_game",
+    "version": "1.0.1",
+    "description": "This is a number guessing CLI game  we made it by typescript ,nodejs,JSand inquirer",
+    "main": "main.js",
+    "type": "module",
+    "bin": {
+        "19_guess_number_game": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "19_guess_number_game": "^1.0.0",
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "19_guess_number_game@1.0.1",
+    "gitHead": "18ca31107ff42d16d413ae3c7454e943e4796b19",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-ILF2VQtvCdoiZML4D855wXMZjRrMp5vM1oaNMmV8ifvdlRFpMlDl9FXjwFvW6l1kviuOoO0j9EW8noYuCxiEaA==",
+        "shasum": "02a6d86136ad3af25451c234b7f55174d577f4c9",
+        "tarball": "https://registry.npmjs.org/19_guess_number_game/-/19_guess_number_game-1.0.1.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14242,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAXe76Z2J21updLoefuBGuCgzDiA0Q/u440EDqCywlNLAiBRNpLV6BNpHrVXSB5f9+cYBYG84bn9JRSVjbI0nArY3A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ayeshafaisal",
+        "email": "ayeshamughal2513@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ayeshafaisal",
+            "email": "ayeshamughal2513@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/19_guess_number_game_1.0.1_1711147045514_0.5504143987231842"
+    },
+    "_hasShrinkwrap": false
+}
