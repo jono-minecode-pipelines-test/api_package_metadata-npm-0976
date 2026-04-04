@@ -1,0 +1,52 @@
+{
+    "name": "00dragons-conquest0-battle-game00",
+    "version": "2.1.1",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "00dragons-conquest0-battle-game00": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/node": "^20.12.7"
+    },
+    "_id": "00dragons-conquest0-battle-game00@2.1.1",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-IIUQhEBWJKR3WXlF/qUBfnOEF9W9ZCcUwwatNQkKv7iHweLclm2P4M/8C0ElihgiPtoPrchHI0tzkZ8zsQe5yg==",
+        "shasum": "996a5440aea7840c44da787e4df165ac4f905053",
+        "tarball": "https://registry.npmjs.org/00dragons-conquest0-battle-game00/-/00dragons-conquest0-battle-game00-2.1.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 19453,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD+9aDlxxqYVSYqkfiKK8RTLQu+F3ZptJh9SDuBn4tgtgIhAOzOCfA8EFJfzh39IFUwN2k6KvIuwwj9FmS68KfPxRz7"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "haniarizwan227",
+        "email": "haniarizwan0046@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "haniarizwan227",
+            "email": "haniarizwan0046@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00dragons-conquest0-battle-game00_2.1.1_1714065294749_0.32382141794329833"
+    },
+    "_hasShrinkwrap": false
+}

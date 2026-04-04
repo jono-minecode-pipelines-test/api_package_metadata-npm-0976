@@ -1,0 +1,55 @@
+{
+    "name": "01-a8da2-guest-verification-cli",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "01-a8da2-guest-verification-cli": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "IB Coading School"
+    },
+    "license": "ISC",
+    "description": "this projrct will verify user if user's entered  is present in today invited guests ",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "01-a8da2-guest-verification-cli@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-3i32RbLR3zCpNcigjWe7nzQ22GH5l13FRRHR0nxZWcIrRFSMwWXhAUO7wzkxqanx6LtNXCeik6FS5eH4DZWQeQ==",
+        "shasum": "09bcd2cf5a8b4748bcd9534ad58faa2499a9b175",
+        "tarball": "https://registry.npmjs.org/01-a8da2-guest-verification-cli/-/01-a8da2-guest-verification-cli-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15439,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDVgh7dOMi8haeQA3C72VH5lCSdBalPGQnqIkpCsXneXAIgGYsgbsytsljI1LYtyVWq+E8NykMlbCLT9lJmH0jSXsA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mardan873",
+        "email": "alimardan873@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mardan873",
+            "email": "alimardan873@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01-a8da2-guest-verification-cli_1.0.0_1716973931407_0.9405531507469003"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,45 @@
+{
+    "name": "01slc_unsolved",
+    "version": "1.0.0",
+    "description": "Put your description of this package here",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "01slc_unsolved@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "10.15.1",
+    "_npmUser": {
+        "name": "slcassidy",
+        "email": "samantha.l.cassidy@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-T2HSMdAunHLWZrYXxaQaWCICPh6zs/u6trTKOvioczeW7aoQg3NtGcKk1gy6eXFk6GsMYxrUwQJFHN/51nqRDA==",
+        "shasum": "93ee9b965126f2b2bb301ddaf20de13743dfaeec",
+        "tarball": "https://registry.npmjs.org/01slc_unsolved/-/01slc_unsolved-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1418,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdAX/yCRA9TVsSAnZWagAAs9AP/iStbaBQJVLJAlZf/82P\n31jDqJgAMrYty0qC5wSCy1wotK7nxLnnvfCLpSHSJgGWzOlyF2ce1nT5Jstv\nV5qdy7TMo4pzmlOwUt1Ajj70mh03p5rvBd4mU+hJlpkhJNZ/ZNq4fHeFn47q\n2XwFQW9tLcE4T4iNee8rmISfZ6RIdBnUpbyw2ZvWKbWra5Q0ycprZOCT2drr\nq7UgnLw335l1bRnT1LU06Jzhk0/ueee632fXIPn9y+K31FcdgIRlG+1mBYn/\nqXx9LzajEiqRJuacdngPcXfZ5W+v9aNV0AgOdLR0YvywRw24ya736kJktZPS\n/6YWkKKWbs/n489phFDTwCqB2tcFte0FA6pwkOLFvHNZARD8SrzI9PBpsGe2\n+55/3Ej/FicSf3qWOQIQreArA8qupR0UI9ZvE9u30jh74glpiglhDYUq1Znf\n37gWQAYe+NdJq6Bv8rlNFzom+bivfxe2M8DSZ/LdSJ6UfnBzoLoTdSaqABBZ\nz/nu5LPpbsDBcCI1zLseflOSd7x13J41ayhyqCZZrQo9T/G7l03LnJjfwEKY\nv9uIg8aaaw0FZHqMEq5oENhlaK8ZqNxrp+Tc5XLGexJrLWv/+d5yYbC+j/cu\nkLU4UG/64qeZV42wSj8YygtMPE8H2A+rtzUT1RyFe9gE40Rcp+2n9YmKgwbL\njiwH\r\n=i4Ms\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFJ5PHXBzujSeqcXLY6+Eylu2fiptkQW0yrS7csBJ2B2AiEAvXRSpdKOikIqAFi9+mrQ6+zQzH1ARKbi/uO6zlntOWg="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "slcassidy",
+            "email": "samantha.l.cassidy@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01slc_unsolved_1.0.0_1560379377932_0.9301971681678367"
+    },
+    "_hasShrinkwrap": false
+}
