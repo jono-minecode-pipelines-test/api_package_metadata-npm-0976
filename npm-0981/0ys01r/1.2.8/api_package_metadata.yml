@@ -1,0 +1,45 @@
+{
+    "name": "0ys01r",
+    "version": "1.2.8",
+    "description": "0ys01r",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "richardthompson63mw"
+    },
+    "license": "ISC",
+    "_id": "0ys01r@1.2.8",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-6ekYwMv9K8KbE6GcsU2n/ahn35dYU+GWbGyCzbTdCz8QKYiS2OrdbbNQgyc32gFgF8IJNwpw06v6qUfr8gtx/A==",
+        "shasum": "eb0c274b0fa7430c4dd74cd88a9133b16bd34677",
+        "tarball": "https://registry.npmjs.org/0ys01r/-/0ys01r-1.2.8.tgz",
+        "fileCount": 2,
+        "unpackedSize": 829,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGdvEQb4BLnxoV8gVYMJhTyHlc+fATRDfOE26LzntivNAiEAnf8S0wS2PtNbga0lpLPMRQq9FxJpI5IrybMXbGO73mo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "richardthompson63mw",
+        "email": "richardthompson63mw@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "richardthompson63mw",
+            "email": "richardthompson63mw@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0ys01r_1.2.8_1683488107506_0.3970249166659001"
+    },
+    "_hasShrinkwrap": false
+}

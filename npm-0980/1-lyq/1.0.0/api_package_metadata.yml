@@ -1,0 +1,43 @@
+{
+    "name": "1-lyq",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1-lyq@1.0.0",
+    "_nodeVersion": "20.12.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-n5Lvjsu9C9GXNL5iaV4ga2tGWSRuVIUVyFEEiEXvyBXBEgqm3cSPUUqAsE7FGfp/tS7TZYhoGqvLYsSOaiZMRA==",
+        "shasum": "8cecea591645404c36218658b9b55e74b10ab82f",
+        "tarball": "https://registry.npmjs.org/1-lyq/-/1-lyq-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 234,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD2YdIFlXAPfp41RAflhDi3TgXdtTFD3U30Lzx6wrGb1AIhAKnwEf7vaWIyfhp47QVTSCtxUeo+bdylA0/A+UutUiv+"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "lyqlyq",
+        "email": "1226885778@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lyqlyq",
+            "email": "1226885778@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-lyq_1.0.0_1731308512862_0.3668940897347557"
+    },
+    "_hasShrinkwrap": false
+}

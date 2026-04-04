@@ -1,0 +1,45 @@
+{
+    "name": "0w86h2",
+    "version": "3.3.4",
+    "description": "0w86h2",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "stevenmiller30gh"
+    },
+    "license": "ISC",
+    "_id": "0w86h2@3.3.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-6oUd6/eoeDD9IYi08ntI+pJOXpdk5SGPMXLv9/pkOhEY7/4bPqiuBxYg8Oy1lQYnCrzKzqf54n3sVvMi0Wg2oQ==",
+        "shasum": "9e72feb44a6d7bdad3d8d1f2ac1be9558f742bf9",
+        "tarball": "https://registry.npmjs.org/0w86h2/-/0w86h2-3.3.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 848,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCYbaZgSGJl8Ti2dFlrJBVVLGsoR8PHxy0lo6DWTIZxrAIhAI8Y/jaaUsA6WGrwDXBk4jIHYP/6cCMdjYN8dJlZ0FLm"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "stevenmiller30gh",
+        "email": "stevenmiller30gh@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "stevenmiller30gh",
+            "email": "stevenmiller30gh@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0w86h2_3.3.4_1683380231340_0.8008820045111382"
+    },
+    "_hasShrinkwrap": false
+}
