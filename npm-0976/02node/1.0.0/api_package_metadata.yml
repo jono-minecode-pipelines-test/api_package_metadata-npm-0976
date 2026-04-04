@@ -1,0 +1,48 @@
+{
+    "name": "02node",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "filesDisplay": "./bin/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "02node@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "10.15.3",
+    "_npmUser": {
+        "name": "xuxaibong",
+        "email": "799070732@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-5+d9rya7Vf6edIgMYzOAoRdRLWFzIGB0Blvi99O7VXS3IZ9lzZ4rUnA1qYuJ8lqEXmuAp+tHv4xfVuWZvu7XdA==",
+        "shasum": "90fe0424c88f0663a1f61074adf8e6795cf4886a",
+        "tarball": "https://registry.npmjs.org/02node/-/02node-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 1012,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeCp7zCRA9TVsSAnZWagAAIyMP/jL4M5+5+vsKPghzl0WD\nV+qTF+R67M2TdJGJ6wkRSLVhVysuIp70WoHzdItQm6mu035RfDNum3CsIt4G\nKG0AtusjuS7zl5sSCXayvB15NFR1kytvDhE8cPoP2MFW49My14ff//xKTkRk\npcaKF09bBP6GarTSGoE3z9Ni9Flx2tiby94WzjwfuiZ0TYVBf55yf1e+vt98\nnegso7pF7pQDL836GGBpni9VsF5qJ398uHm+bmC4Tlh9XHRH9oXehGdEOTo2\n1UsB58NG1KxkDKFFC54hLOFJtuzqFWGZ7bi7fQXJNhmeASe91/ue4rTS5+gY\ne0A02cto8vqX4m5EaxP9MITCYnO/hzM6wEG6aKBHxDjyGb61wJDFX20jowwZ\n/XxfRKBezHm4JlBSsXQ+i274222OREPDyKVPyOkvGZ5kLNigOHWAvkjT4tDV\nFUvlDTegtMlnwps+nNfkD/y/WwHwwcJVMSsdeCCAtA/UHlR6kGKNODdN+bS4\n8MUhX8u9wa9kTgml/c0qsMNQyzsjRgLSsLBWTXccmB3kj6NM6bYsHlmGnXLF\nibPz46hUd56EOpJVj42AvPE5yS9GrnAi3BRuDS9V/dQD6B6kG5kTQOlupAiZ\nDgzTS2y1fGyHZQzqK/NxpmTvdVa3wRCsa+NXyx0Hc7l0EO+44A+68Jaz96jJ\n3qXg\r\n=Gjkf\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC1OVIjNIcKQvBIb94xVU1Ffq3Nzai/4TxYLutcIuir9QIhAKLzPAIuN/Ojqb/Kh+46I/GSPVvd6tiYRes1zEvP5DWN"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "xuxaibong",
+            "email": "799070732@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02node_1.0.0_1577754354873_0.5020815445768678"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,43 @@
+{
+    "name": "08-custm",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "08-custm@1.0.0",
+    "_nodeVersion": "22.15.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-CSrmzqKePdxKs7CIUu/r+NgQjBorJm6yFwejxnXQVk6wvNeoUIUu1/bM/P3zCZPXKQkdl0Og4XAEODSTX0HZAg==",
+        "shasum": "89052c29cebfb24ca098703109fd4198bf41b423",
+        "tarball": "https://registry.npmjs.org/08-custm/-/08-custm-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 381,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIEWluTCMqYfoanANk5q0xW6d/gEsd366tXKa9Grne4EnAiAgCQUEy9KYbRYZ2mbJh1rFdGh+wpG9Ti2s19Qyh4h/cA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "1pinger1",
+        "email": "1277627619@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "1pinger1",
+            "email": "1277627619@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/08-custm_1.0.0_1747380446156_0.07410859784157453"
+    },
+    "_hasShrinkwrap": false
+}

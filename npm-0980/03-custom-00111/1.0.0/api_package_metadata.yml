@@ -1,0 +1,48 @@
+{
+    "name": "03-custom-00111",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom-00111@1.0.0",
+    "_nodeVersion": "14.7.0",
+    "_npmVersion": "6.14.7",
+    "dist": {
+        "integrity": "sha512-at+b/ww3ZlwwstVkcmhiafWRLSCjPltnToFQiJBSTWYDG4geMmTbzfwKsQC612eOkVmKXHni8dWCM+V5Y13uHg==",
+        "shasum": "dfa0b299ebf8cb05a75700987eb37bb8e0f65eb2",
+        "tarball": "https://registry.npmjs.org/03-custom-00111/-/03-custom-00111-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 389,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg4u5jCRA9TVsSAnZWagAApPEQAImFlXgsfGp4Vnt1KT9D\ncuvHG+bV3Pcl+/byq8WWBiXmdZbFTM6Rq57sSD7LHP87AUrK6ZIcpkDcUXPi\n0kkVhcnu/l0iFwk4tHif4RvB/zADvajHXuxIeCtKhBuZMxqlcyOhFNPZqf+X\nH0ByYc3E+jbqv7z/gdBXJeSUZxyoFTUKCSyO9QTLKG5n6gpmLIpe8d0agyDm\nRnls7v7WFiXm7NzSssOdRAlrHsJmMvpRAJIuHbjyF4b/46A9DPouheLqtAXa\n3Tbj7NW/FuV69zjfygxzH6V0p/yjSYvXd4pUgaEVUi9T5Fdo/eyhgxXsPkqu\nCtCy2ORyyoJb4iQNgSqryu+KNvLY5YsEV07OzKU4C6P5WkJRT5Wh8TzKUSpd\n2HCwSe6x+q4+Vx7y/Kn1moc4WjiTxGFDO4FH48U59pNChI3PMD0CCmTArGfP\nDCAq3S6d3lZaj9e/OGvlXJeAxgMdVhbnD493LbiWD6rzZlXJ33tSxjzNZsbA\nCRytNnWdVJpPD2dWgMVBLcliJrLJiCf1jLg23rQR+9xT314MRwUQ0qpVSndf\nYVwW5nYQnS8Hh4T7mYkheSwq6J26iarFD1ei0qTrR7FfyosD57o/Khz2fcV4\nFgKQXKxac9SgB5EHn4y5g89eCJcX8ZDk6Z6meYqJIWqzdmOx0qfqW9ZgWKla\nR8nB\r\n=tMbp\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGSq7yXI43HCyo+ifCVFA8KOKUGj56tAQBxu5vUxPMDTAiAkyVhCDBI/FHs/UKYOBx6dgpKFKOrCPppmxRNxwTDQ4w=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "leonqq008",
+        "email": "365324635@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "leonqq008",
+            "email": "365324635@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom-00111_1.0.0_1625484899313_0.30172897851517644"
+    },
+    "_hasShrinkwrap": false
+}

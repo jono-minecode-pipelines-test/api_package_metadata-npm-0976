@@ -1,0 +1,45 @@
+{
+    "name": "03_fibonacci",
+    "version": "1.0.5",
+    "description": "",
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "test": "node tests/index.test.cjs"
+    },
+    "_id": "03_fibonacci@1.0.5",
+    "_nodeVersion": "22.19.0",
+    "_npmVersion": "10.9.3",
+    "dist": {
+        "integrity": "sha512-s3xaQtdGwBbayIg7hpH3mnsyl3a70b/4jCDvxb8xRLQAoGS7jh9QKHgGM8Awo/ekkiJV+cNi3J2WjpjRY0kkrw==",
+        "shasum": "1965347f8a3bbd24205b2ea92a288644c612436d",
+        "tarball": "https://registry.npmjs.org/03_fibonacci/-/03_fibonacci-1.0.5.tgz",
+        "fileCount": 6,
+        "unpackedSize": 2165,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEYCIQCTfUjJfJgYyf0T/vtf+imhQ1c8F+U96g6RmW5O/z1cQwIhANGZq0v2drKX6PRD90/FHDP3IAhU7D3Q2W8YT8PvpVqf"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "3kynox",
+        "email": "thierry.prost@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "3kynox",
+            "email": "thierry.prost@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/03_fibonacci_1.0.5_1759218139707_0.887889198359604"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,43 @@
+{
+    "name": "03_fibonacci",
+    "version": "1.0.4",
+    "author": {
+        "name": "John Doe"
+    },
+    "license": "ISC",
+    "_id": "03_fibonacci@1.0.4",
+    "maintainers": [
+        {
+            "name": "3kynox",
+            "email": "thierry.prost@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "a54dd08c2d7cd0d945b7ba8dcc87c99ca637e2f7",
+        "tarball": "https://registry.npmjs.org/03_fibonacci/-/03_fibonacci-1.0.4.tgz",
+        "fileCount": 5,
+        "integrity": "sha512-J2ERGYXMJrs66kM3T7MzI0OLmu6A73gnICjVQrOgpPYdlwxl/126WhjsZSfgeLUKt9TE+Qvik7ynF2KO4MtE+Q==",
+        "signatures": [
+            {
+                "sig": "MEUCIA/gQjsa8FWSWYt4gsTxWzXhMDAmeRMyW0tK9NVFwxAyAiEAre8rP1gtIquNKxp2HZkDQE85c/v6DU4O5SmQ2cWcOBY=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 4381
+    },
+    "main": "index.js",
+    "type": "module",
+    "_npmUser": {
+        "name": "3kynox",
+        "email": "thierry.prost@gmail.com"
+    },
+    "_npmVersion": "11.2.0",
+    "description": "> Write a project description",
+    "directories": {},
+    "_nodeVersion": "22.14.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/03_fibonacci_1.0.4_1743688581485_0.06849877545788319",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

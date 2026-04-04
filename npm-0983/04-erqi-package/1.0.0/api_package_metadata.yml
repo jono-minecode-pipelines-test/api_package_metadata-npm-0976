@@ -1,0 +1,48 @@
+{
+    "name": "04-erqi-package",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.17.1"
+    },
+    "_id": "04-erqi-package@1.0.0",
+    "_nodeVersion": "16.8.0",
+    "_npmVersion": "7.21.0",
+    "dist": {
+        "integrity": "sha512-5JWzBUu3cJkvVvaYqV63AVJ/ln9PnxvI6+sQKRPu1icteRDrXhriWyduK//OuBr2xz9+Zm6c2a3exc4Kr1RJTA==",
+        "shasum": "f82b5c18dff1cde5ab177e51fe789b0a1cf8eb97",
+        "tarball": "https://registry.npmjs.org/04-erqi-package/-/04-erqi-package-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 362,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhNgnCCRA9TVsSAnZWagAA9EYQAI5jjAi6tMQKJS6XGT8n\nX22Li1mEmvqzTBBnJEFNR5MR9ZIORQ0vQbHKa5dbLZQVy+biCplbYJHw7oBy\norZPRqpWNroP57uy9RiivUTUf6g7PoL8DzfhvLrIaCdg1XaR7BJY4l9Iomrh\nhNST5GvfCPN67Bxb4y+zaov0hM0+EnNxwdRV0E6VNnNMgeeMfZGOboDg9+WJ\nDnmtLBw1xVpL+wOyg7wWU91iBTbst3B43rTV0wgK4WLBJQjCw3uN/8QU1Kzi\nX1gjZyeJYyXddpe1YcycR7FGTmfCXrRkZdfFeIzveTdk5snT6axtEZIxaQaS\nmJhCmRfzH1t0WHrB5yccpj4KwCADVo+zxkHi0HAFwtLKHetA36rMoicT1nYA\n/RsKw0S0rDrcpvvsXoqFpaPRakPkBHyYJTJnTGG3U0wynlYqWgV1COgYELQg\nTbvHK6YXFBbgtEajfw4BJTNgMDBEf4G0X9KU2bXcPD50Ri4NQJsCuar7N5rw\n5mB8nU7n6smYkps5eXYOBBY/8I++D0pGBMIleZNq681n4fDtRoTePfKTbsyK\nmtbRdvpAh55mnfZTeSB65CuPVeG7B7ZH+S32v1PIG7YMHWrp5brJzxTWSCFG\nnODtBYrTD8AnJH/ZHIB+iHxN5IwW2CdENJpZ+XfM2uGz3DabuCE+MQksjiih\nveDC\r\n=H4yT\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDgOKIRot1V1zEsjZwy/oyz0U3ya3U36kMqThnbsWPilgIgGx4H0GHLuDicDfTMocEPMY3nFmjk1FUgRl42S40YFr0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "erqi",
+        "email": "1695251128@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "erqi",
+            "email": "1695251128@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-erqi-package_1.0.0_1630931394294_0.4435889180862471"
+    },
+    "_hasShrinkwrap": false
+}

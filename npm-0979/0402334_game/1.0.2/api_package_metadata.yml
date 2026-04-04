@@ -1,0 +1,57 @@
+{
+    "name": "0402334_game",
+    "version": "1.0.2",
+    "description": "\"guessing game\"",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "g-game": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "\"abd\""
+    },
+    "license": "MIT",
+    "keywords": [],
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.11.30"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "_id": "0402334_game@1.0.2",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-ZZlX6LVnR+AP7YSrlbnoS2t9sLXfoM/6nnGzoTSLig8HCImoLr+nELphkbZERTczGFX7Y9u2OHdQAu86iX+0iA==",
+        "shasum": "4015b7aaceaf7c6d862de420be7b46ef2758f379",
+        "tarball": "https://registry.npmjs.org/0402334_game/-/0402334_game-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13735,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCEOSx8lEZNEW5p4AF4pcoRhcpOtZgsGRjNSZgIl524aAIhAKxOUYXO8LvGytc3upKwfmY3LZ5jbYJgIDGNyJf0C3rI"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mudabbirali",
+        "email": "mudabbirali000@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mudabbirali",
+            "email": "mudabbirali000@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0402334_game_1.0.2_1711545462126_0.5003535293405821"
+    },
+    "_hasShrinkwrap": false
+}

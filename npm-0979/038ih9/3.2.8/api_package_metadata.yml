@@ -1,0 +1,45 @@
+{
+    "name": "038ih9",
+    "version": "3.2.8",
+    "description": "038ih9",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "edwardhernandez57n3"
+    },
+    "license": "ISC",
+    "_id": "038ih9@3.2.8",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-sh8/tuO3cLFrXmYuaM2lCDcLOQ9h+YlqbKo3K9kJsOc31ZE4onvtDjN4F4Q3+/HmFmsJKozT1ZaxBlOfL135Yg==",
+        "shasum": "6804ab9a1bce2ad89d9d4482e9adda71de8076fc",
+        "tarball": "https://registry.npmjs.org/038ih9/-/038ih9-3.2.8.tgz",
+        "fileCount": 2,
+        "unpackedSize": 899,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHfSRjzqWjqgsZu4S6E87acBxVJOAXTqCbaoLw2GHAxHAiBfj0YJzqIl2Y3hygw4F5NxHEQpP+n/OjTxYmefXXNMLw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "edwardhernandez57n3",
+        "email": "edwardhernandez57n3@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "edwardhernandez57n3",
+            "email": "edwardhernandez57n3@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/038ih9_3.2.8_1683452220816_0.006970923971781007"
+    },
+    "_hasShrinkwrap": false
+}
