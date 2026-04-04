@@ -1,0 +1,58 @@
+{
+    "name": "09-program-countdown_timer",
+    "version": "1.0.1",
+    "main": "index.js",
+    "bin": {
+        "09-program-countdown_timer": "index.js"
+    },
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "date-fns": "^3.6.0",
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "09-program-countdown_timer@1.0.1",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-lwV7wXBndgR3ve3la5jx891kAoC6YALtNXC2RLSynoEVLDpf8cFnE1yFQJzVr95ZFlORIJSmcjTENg6vNl2sBQ==",
+        "shasum": "edb809b5455af60b15ae8149934d449e5e17de95",
+        "tarball": "https://registry.npmjs.org/09-program-countdown_timer/-/09-program-countdown_timer-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15416,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCU+ogc4nGIcnY1cJlwDZ/2GLr1KYEaC7anUvhODPy6SwIhAPBa+WD5/JPpaaokDFnWCMZpb8n2jx2sHlQIH6P5wrmB"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "fiza-sohail",
+        "email": "fizasohail512@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fiza-sohail",
+            "email": "fizasohail512@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/09-program-countdown_timer_1.0.1_1716073098182_0.3476340096380619"
+    },
+    "_hasShrinkwrap": false
+}

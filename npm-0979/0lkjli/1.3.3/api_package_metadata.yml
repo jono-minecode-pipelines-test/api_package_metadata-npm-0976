@@ -1,0 +1,45 @@
+{
+    "name": "0lkjli",
+    "version": "1.3.3",
+    "description": "0lkjli",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "richardparker69tk"
+    },
+    "license": "ISC",
+    "_id": "0lkjli@1.3.3",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-dnNcyBzZS9R3f7t0GMap+HTvBwKrO/027WujlRpNJI4tPYjfaRFJKpnX2Gh1HPJOJaVrS6s9cJDnX1hNOGci5w==",
+        "shasum": "e189fcdb36a8cd559a231ca0584eadb9fd77e62c",
+        "tarball": "https://registry.npmjs.org/0lkjli/-/0lkjli-1.3.3.tgz",
+        "fileCount": 2,
+        "unpackedSize": 742,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAa0I/WbB4ZriD6Wq3Fhiw8mzU4Iv6Cw2DoLfmxp1ZumAiEAzlFuL0t0zAYWmu3Ulf4J4YlUF0cbH3cnV3IUYSgjkh0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "richardparker69tk",
+        "email": "richardparker69tk@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "richardparker69tk",
+            "email": "richardparker69tk@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0lkjli_1.3.3_1683297384153_0.23241935211620146"
+    },
+    "_hasShrinkwrap": false
+}

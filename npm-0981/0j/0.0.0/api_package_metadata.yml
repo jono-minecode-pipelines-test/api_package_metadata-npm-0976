@@ -1,0 +1,37 @@
+{
+    "name": "0j",
+    "version": "0.0.0",
+    "main": "index.js",
+    "license": "MIT",
+    "_id": "0j@0.0.0",
+    "dist": {
+        "shasum": "3172277fa570cfd14349743db406a4cc49e191c5",
+        "integrity": "sha512-flGAcgvUdYWQf9ujJd1KWnl6wH34rJR9c6lXx3ue3hGWjuCD1yB0aoO8YLtQ8VmWTxjHJ3J3Fp20mA6A3EW1fA==",
+        "tarball": "https://registry.npmjs.org/0j/-/0j-0.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 83,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgykt2CRA9TVsSAnZWagAAGs0P/1fk/5ppwvycWGm88VvO\nIJxI3fF+BLMB7n5zUjkLyXYC++5ZbvWIW1k5MAmuS7hfYAeZvTDHoDBPlFZ/\n7Ss8t3fvgguWotiQkkwwGOTgxcbkzq/GQnRvcnInn8c1p2YKWFNq0yWh/ceG\nNmg+bV2E8tRLEfYTLUoX53KgVMUdkljbwm5C5txX6IXQIb9lfs9Y1t1+c1nm\nqE4ObavH6KkX4hbV1676uoC10TGe99yI9Olb0/boZf56qYylVYXclGxtCu1D\nKD9L9UnTqsiszZBAXOQkcZainLdoSKCm0T280AKj7KPd6XAlQhlUBav2ai8r\nheyFzlhNvEG5voI44va61iTBV2yYHvTjaUQFav0VmMO6mVyH93JsikaDzqqv\nlIG4yO15NuL8U3DyumFOVc6N1yOoVsvJUBTYFBDBLyIFF401BMTUJuw434sT\nDkh8t/8FQJ448laTV90D6tuG2JacrxQ2GyB35gb6zJ1A4sWPTDH3i4zL7R0b\nTAwjOXMifzrslypFCb9k9xtN+ETeJpw6IT0cqqAKaKuf0DVXwOjs21MLypNa\nw4nTAZhAMB1W8haVIUeprRfP/okVpCp8hSsXdLR4A3OMQN8Ykr11MYMtMaFX\n4nxqGR+DQkoLESR8vhwgMFkvFCp2XnUOj2yaeeUaC1f45UT+htNXHaREgb+7\nJP8X\r\n=TJVz\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAx6b7DGTg+RRyYTS2p/Zz0Oi3RCwpKy0FAGB0aFZyIEAiEAk1itDxinMYQCwYDVWHoKoyb3UijnRhN2XHpGeclvYPU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "configurator",
+        "email": "configurator@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "configurator",
+            "email": "configurator@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0j_0.0.0_1623870326406_0.7766890333182197"
+    },
+    "_hasShrinkwrap": false
+}

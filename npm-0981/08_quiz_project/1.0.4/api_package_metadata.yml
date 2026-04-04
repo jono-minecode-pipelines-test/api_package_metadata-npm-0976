@@ -1,0 +1,55 @@
+{
+    "name": "08_quiz_project",
+    "version": "1.0.4",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "08_quiz_project": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@types/node": "^20.11.9",
+        "g": "^2.0.1",
+        "inquirer": "^9.2.13"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "08_quiz_project@1.0.4",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-KaOuHyAv8VR+VdD8HB+CpcHBKi0TTg8HQntQfKoJIO5XBIVnNazios6wHUSDtFvXlXLP5/ng8WNdfVvGuld6Ow==",
+        "shasum": "6f5add728a0d1987f3f32d97ea0b0ca045cb0454",
+        "tarball": "https://registry.npmjs.org/08_quiz_project/-/08_quiz_project-1.0.4.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15506,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIADALX/pJUM8fr9g13iQhQHhY4dTFvOjdXV7cBqYohroAiBm4NjR8hjuOdzFpngEHTsZl5KzYtBaVgNZoHbpeo8p7A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "iqrazainab",
+        "email": "iqra.learning23@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "iqrazainab",
+            "email": "iqra.learning23@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/08_quiz_project_1.0.4_1706620251338_0.5951584396548533"
+    },
+    "_hasShrinkwrap": false
+}

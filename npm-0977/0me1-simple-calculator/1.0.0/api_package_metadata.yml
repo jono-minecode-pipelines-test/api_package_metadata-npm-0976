@@ -1,0 +1,55 @@
+{
+    "name": "0me1-simple-calculator",
+    "version": "1.0.0",
+    "description": "A simple calculator made by using TypeScript, Node.js, JS & Inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "0me1-simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Muhammad Omer"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0me1-simple-calculator@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-zZo0WDhq3b+nDrDY1RKS9C0CqipDhiNruRKlP8xld6DtMZUAh70kfOqW2HuGt55Hl23YQUesTcBb9LX+aIFYiA==",
+        "shasum": "89edd0e70e754478fc837733150e3f3c01781b24",
+        "tarball": "https://registry.npmjs.org/0me1-simple-calculator/-/0me1-simple-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15511,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFTQWgyZhPOA4EAblrKdK12ut3gBy7Nz9jjxzNXGrx+zAiEAiHg75bcYheDU9HWEU/G8I7bfsXLrTChb5C5e1hHnR2k="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mo.0mer",
+        "email": "omerspac@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mo.0mer",
+            "email": "omerspac@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0me1-simple-calculator_1.0.0_1711015280554_0.46762638614240304"
+    },
+    "_hasShrinkwrap": false
+}

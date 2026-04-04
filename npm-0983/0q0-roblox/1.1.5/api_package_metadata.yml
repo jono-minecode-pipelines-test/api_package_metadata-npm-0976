@@ -1,0 +1,64 @@
+{
+    "name": "0q0-roblox",
+    "version": "1.1.5",
+    "description": "Okwo Roblox API",
+    "main": "lib/index.js",
+    "directories": {
+        "lib": "lib"
+    },
+    "author": {
+        "name": "0q0 Team",
+        "email": "team@0q0.eu",
+        "url": "https://0q0.eu/"
+    },
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/0q0-Team/0q0-roblox.git"
+    },
+    "bugs": {
+        "url": "https://github.com/0q0-Team/0q0-roblox/issues"
+    },
+    "homepage": "https://github.com/0q0-Team/0q0-roblox#readme",
+    "dependencies": {
+        "bluebird": "^3.4.0",
+        "cheerio": "^1.0.0-rc.2",
+        "entities": "^1.1.1",
+        "request": "^2.81.0",
+        "request-promise": "^4.2.1",
+        "signalr-client": "0.0.17"
+    },
+    "gitHead": "b8532642585f2cd044fbfe59f08e59c00d3f4b8e",
+    "_id": "0q0-roblox@1.1.5",
+    "_npmVersion": "6.1.0",
+    "_nodeVersion": "10.4.0",
+    "_npmUser": {
+        "name": "0q0-team",
+        "email": "bot@0q0.eu"
+    },
+    "dist": {
+        "integrity": "sha512-3Bo0Msa1XNSCsNPvO+pORXZBLiQHVTvZ1vRsVTic8YZdoK/WFonBu/eFu7zzAsCTW1Q9SeQoqe4gRwHLiQPOCw==",
+        "shasum": "d5e24451d30975aaaf051a9e14cf729b9088892f",
+        "tarball": "https://registry.npmjs.org/0q0-roblox/-/0q0-roblox-1.1.5.tgz",
+        "fileCount": 86,
+        "unpackedSize": 115901,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbO0fgCRA9TVsSAnZWagAAnToQAKBR5ra6iDx9Lg2AavbD\nv0oB5XNmq/lDYAg21jrL6nbGbB2Uxc1ejvBqPjmX6sNLFJez+wr7AATe0GSm\n/T0RTPgOei7vJ/ltpFeZZhvdQdEG2zYXpOJw3rs/WCt6356IXF+FukD8vx8A\n28+NWrB67D/nd0CRo74Pu4FJyBlxPyFMlZJrWNHhFNrt/nFdqDdo8H1KcLIC\nwgx2SBCFfo/tzHEIXbAIrOy9gq0E7j2DEw9/BmUMusIzNFbx8PRhXfzTaIW0\nOhuj4ZJk73YC0WOwlN1NV+k4/DdeHCj1gxrHy9KQK+4AVo298bIbDd4eKFj3\nU7LWip2mFGMV0M2/uhh4Hsc7R2tZQsD/bVgvm5Gm9X6ytIPZjm9ts+NbaEuT\n7Q0bS2WSlvhzTtZENdp1PBIhlpgyJWbAbjDcf8FUQKI/SeCUaEnjGHRiQEjg\n0JCQ4Qi3vW+454dIp+Nz0x9JJhu9Rh0RPMqLm7iL9md9J/8HWvS7ETn57elb\nBtdl3od9W2kRFCnc+SJOtZx4q+0dNSp6HdiR41sxDCadI4wSebANYP0V2gM3\njoLFfeaTUCYmqJsQUOM+vg1edV3xuvVVnImniVn5KFIifhUZqSi+CAWggD+q\nus0qceJg6LP6pA3O1BaMrYi4CxAYaYpNBUYc4/wKTyaQyG2G5U6NEDmFDMlg\n5wqr\r\n=uGGk\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD+X5QK4AL8r3jTqvxRUtVhT1a0CxisKJabYBV0eUCCgQIhAMgL5p+Jc+p+6USvxyLYx0puJ3DoihkeJv05szirW0m7"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "0q0-team",
+            "email": "bot@0q0.eu"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0q0-roblox_1.1.5_1530611680009_0.10640620043242133"
+    },
+    "_hasShrinkwrap": false
+}

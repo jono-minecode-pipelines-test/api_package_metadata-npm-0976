@@ -1,0 +1,56 @@
+{
+    "name": "080_number_guessing_game",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "080_number_guessing_game": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Farah Almas"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "@types/node": "^20.12.7",
+        "inquirer": "^9.2.18"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "080_number_guessing_game@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-GV1hiwwOl2Uz/E78gx8qh+tYAl9I9qTj2gc/IqVDDCVbzkiFd+cRa4/by3qIgBEISTKL3pjMey4o54xy9zOdUQ==",
+        "shasum": "8cdcb2b0915ff62b4dd4637ebcde56cbf58a500f",
+        "tarball": "https://registry.npmjs.org/080_number_guessing_game/-/080_number_guessing_game-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13781,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCBJqzh0yl2racpHfpk89DTriQCRPo7up6tlAi5Emhi8QIhAMwZT5aZ0w3wsF6qmv8Lsl1VB1scUNgMA3FgGD/UfYuG"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "farahalmas",
+        "email": "farahalmas080@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "farahalmas",
+            "email": "farahalmas080@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/080_number_guessing_game_1.0.0_1713017229433_0.04945160237649682"
+    },
+    "_hasShrinkwrap": false
+}

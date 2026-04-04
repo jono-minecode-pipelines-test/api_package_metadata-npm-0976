@@ -1,0 +1,55 @@
+{
+    "name": "09-ib-currency-convertor-cli",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "09-ib-currency-convertor-cli": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "IB Coding School"
+    },
+    "license": "ISC",
+    "description": "This is currency convertor CLI project",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "09-ib-currency-convertor-cli@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.8.0",
+    "dist": {
+        "integrity": "sha512-9sK+4teZyNWcvuwmlEmd/YPtL/1YGnk6av9dj248xnD0NuQFnAp3s96p3zHkyQfXakyKWz7esVcn+hgwtfZyVQ==",
+        "shasum": "6666631c742729531d1260cd6751fc27eac53d99",
+        "tarball": "https://registry.npmjs.org/09-ib-currency-convertor-cli/-/09-ib-currency-convertor-cli-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 18184,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCBNvAUIv3LBCQQTZyBxGCsk89eCkzoUnAr1opdZJf9mgIgYsWc15ABTnBQt4wt8TYZDUKhOGHyJxZG776peHw49tM="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ib_coding786",
+        "email": "illahibuxjagirani@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ib_coding786",
+            "email": "illahibuxjagirani@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/09-ib-currency-convertor-cli_1.0.0_1717036239985_0.7224516650578792"
+    },
+    "_hasShrinkwrap": false
+}

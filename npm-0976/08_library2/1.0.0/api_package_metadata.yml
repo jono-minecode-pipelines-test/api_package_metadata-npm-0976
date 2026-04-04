@@ -1,0 +1,48 @@
+{
+    "name": "08_library2",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "webpack": "^5.88.2",
+        "webpack-cli": "^5.1.4"
+    },
+    "_id": "08_library2@1.0.0",
+    "_nodeVersion": "16.15.1",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-gTHSSMqtjdpJVqna//oTwclKilT98kQmH4DnIEvVTPxb1vkz/m8R2rgt++0pPNm8274rOg36JJ/+bmWG8YFOig==",
+        "shasum": "5cb87d54ab6ebcfc35ee7521697526047082cd76",
+        "tarball": "https://registry.npmjs.org/08_library2/-/08_library2-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 2700,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQC3CI8LSXgJGPo/Uk5I9FTJ48dRF4WuLrdOeAaeGPYIWAIgPj0KMGtFSwL5yyMyHnXNsdD8sVGJnP+S9zpV9rlQv2Y="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "juseqiqiu2",
+        "email": "374201365@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "juseqiqiu2",
+            "email": "374201365@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/08_library2_1.0.0_1694760614207_0.6029124284389726"
+    },
+    "_hasShrinkwrap": false
+}
